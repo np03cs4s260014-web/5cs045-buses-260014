@@ -1,0 +1,10 @@
+th, td {
+  margin: 25px 50px 75px 100px;
+}
+
+th, td {
+  padding-top: 10px;
+  padding-bottom: 20px;
+  padding-left: 30px;
+  padding-right: 40px;
+}
